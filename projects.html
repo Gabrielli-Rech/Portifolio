@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="description" content="Projetos de Gabrielli Rech - Desenvolvedora de Software">
+    <title>Projetos — Gabrielli Rech</title>
+    <link rel="icon" href="https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png">
+    <link rel="stylesheet" href="/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+</head>
+
+<body class="page-projects">
+    <!-- Partículas canvas -->
+    <canvas id="bg-canvas" class="bg-canvas" aria-hidden="true"></canvas>
+
+    <!-- Navegação -->
+    <header>
+        <nav class="nav" aria-label="Navegação principal">
+            <div class="nav-left">
+                <a href="/index.html" class="nav-link back-link">
+                    <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor">
+                        <path d="M11.03 2.47a.75.75 0 0 1 0 1.06L6.56 8l4.47 4.47a.75.75 0 1 1-1.06 1.06L4.94 8l5.03-5.03a.75.75 0 0 1 1.06 0z"/>
+                    </svg>
+                    Voltar
+                </a>
+            </div>
+            <div class="nav-center">
+                <span class="nav-title">Projetos</span>
+            </div>
+            <div class="nav-right">
+                <button id="themeToggle" class="btn-icon" aria-label="Alternar tema" aria-pressed="false">
+                    <span class="theme-icon">🌙</span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Conteúdo principal -->
+    <main id="main">
+        <!-- Hero Section -->
+        <section class="hero small" aria-labelledby="projects-heading">
+            <div class="hero-inner container">
+                <h1 id="projects-heading">Projetos</h1>
+                <p class="muted">Uma jornada através do código — cada projeto conta uma história de aprendizado e superação.</p>
+                
+                <!-- Filtros -->
+                <div class="filters">
+                    <button class="filter-btn active" data-filter="all">Todos</button>
+                    <button class="filter-btn" data-filter="web">Web</button>
+                    <button class="filter-btn" data-filter="mobile">Mobile</button>
+                    <button class="filter-btn" data-filter="java">Java</button>
+                    <button class="filter-btn" data-filter="python">Python</button>
+                    <button class="filter-btn" data-filter="php">PHP</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Grid de Projetos -->
+        <section class="projects-section container" aria-labelledby="projects-grid-heading">
+            <h2 id="projects-grid-heading" class="sr-only">Lista de Projetos</h2>
+            
+            <div class="projects-stats">
+                <div class="stat-card">
+                    <span class="stat-number" id="total-projects">0</span>
+                    <span class="stat-label">Projetos</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-number" id="total-languages">0</span>
+                    <span class="stat-label">Linguagens</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-number" id="total-stars">0</span>
+                    <span class="stat-label">Stars</span>
+                </div>
+            </div>
+
+            <div class="projects-grid" id="projectsGrid">
+                <!-- Projetos serão carregados via JavaScript -->
+                <div class="loading-spinner">
+                    <div class="spinner"></div>
+                    <p>Carregando projetos...</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Call to Action -->
+        <section class="cta-section container">
+            <div class="cta-card">
+                <h2>Interessado em colaborar?</h2>
+                <p>Tem uma ideia interessante ou quer discutir tecnologia? Vamos conversar!</p>
+                <div class="cta-actions">
+                    <a href="mailto:gabriellirech78@gmail.com" class="btn-primary">Enviar Email</a>
+                    <a href="https://github.com/Gabrielli-Rech" target="_blank" rel="noopener noreferrer" class="btn-outline">Ver GitHub</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Modal de Detalhes do Projeto -->
+    <div id="projectModal" class="modal" aria-hidden="true" role="dialog" aria-labelledby="modal-title">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2 id="modal-title">Detalhes do Projeto</h2>
+                <button id="closeModal" class="btn-icon modal-close" aria-label="Fechar modal">
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor">
+                        <path d="M6.28 5.22a.75.75 0 00-1.06 1.06L8.94 10l-3.72 3.72a.75.75 0 101.06 1.06L10 11.06l3.72 3.72a.75.75 0 101.06-1.06L11.06 10l3.72-3.72a.75.75 0 00-1.06-1.06L10 8.94 6.28 5.22z"/>
+                    </svg>
+                </button>
+            </div>
+            <div class="modal-body" id="modalBody">
+                <!-- Conteúdo será preenchido via JavaScript -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Rodapé -->
+    <footer class="footer">
+        <div>Feito com <span aria-label="café">☕</span> e código — © <span id="year"></span> Gabrielli Rech</div>
+        <div class="footer-links">
+            <a href="index.html" class="nav-link">Início</a>
+            <a href="#main" class="nav-link">Topo</a>
+        </div>
+    </footer>
+
+    <script src="/projects.js"></script>
+    <script src="terminal-enhanced.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="description" content="Portfólio de Gabrielli Rech - Desenvolvedora de Software, Estudante de ADS e Técnica em Informática">
+    <meta name="keywords" content="desenvolvedora, software, programação, portfólio, Gabrielli Rech">
+    <title>Gabrielli Rech — Desenvolvedora de Software</title>
+    <link rel="icon" href="https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png">
+    <link rel="stylesheet" href="/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+</head>
+
+<body>
+    <!-- Partículas canvas -->
+    <canvas id="bg-canvas" class="bg-canvas" aria-hidden="true"></canvas>
+
+    <!-- Navegação principal -->
+    <header>
+        <nav class="nav" aria-label="Navegação principal">
+            <div class="nav-left">
+                <button id="themeToggle" aria-label="Alternar entre modo claro e escuro" class="btn-icon" aria-pressed="false">
+                    <span class="theme-icon">🌙</span>
+                </button>
+            </div>
+            <div class="nav-center">
+                <a href="#main" class="skip-link">Pular para conteúdo principal</a>
+                <span class="nav-title">Gabrielli Rech</span>
+            </div>
+            <div class="nav-right">
+                <a href="projects.html" class="nav-link">Projetos</a>
+                <a href="#contact" class="nav-link">Contato</a>
+                <button id="openTerminal" class="btn-ghost" aria-haspopup="dialog">Terminal</button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Conteúdo principal -->
+    <main id="main">
+        <!-- Seção Hero -->
+        <section class="hero" aria-labelledby="hero-title">
+            <div class="hero-inner">
+                <img class="avatar" src="https://avatars.githubusercontent.com/u/107567308?v=4" alt="Foto de perfil de Gabrielli Rech" width="128" height="128">
+                <div class="hero-text">
+                    <h1 id="hero-title" class="title">Gabrielli Rech <span class="muted">dos Reis</span></h1>
+                    <p class="role">Desenvolvedora de Software • Estudante de ADS • Técnica em Informática</p>
+                    <p class="tagline">Transformando café em código e ideias em soluções criativas.</p>
+
+                    <!-- Efeito de digitação -->
+                    <div class="typing" aria-live="polite">
+                        <span id="typeTarget" class="type-target"></span>
+                        <span class="cursor" aria-hidden="true">|</span>
+                    </div>
+
+                    <div class="hero-actions">
+                        <a href="projects.html" class="btn-primary">Ver projetos</a>
+                        <a href="#contact" class="btn-outline">Entre em contato <span aria-hidden="true">→</span></a>
+                    </div>
+
+                    <div class="badges">
+                        <a href="https://www.linkedin.com/in/gabrielli-rech-721524278/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn (abre em nova aba)">
+                            <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" width="108" height="28">
+                        </a>
+                        <a href="mailto:gabriellirech78@gmail.com" aria-label="Enviar email">
+                            <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" width="108" height="28">
+                        </a>
+                        <a href="https://github.com/Gabrielli-Rech" target="_blank" rel="noopener noreferrer" aria-label="GitHub (abre em nova aba)">
+                            <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" width="108" height="28">
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sobre -->
+        <section id="about" class="section container fade" aria-labelledby="about-heading">
+            <h2 id="about-heading">Sobre</h2>
+            <blockquote>
+                <p>
+                    "Programar é mais do que escrever código — é resolver problemas, criar experiências e dar vida a ideias.
+                    Sou movida pela curiosidade, aprendizado constante e pelo desejo de impactar o mundo através da
+                    tecnologia."
+                </p>
+            </blockquote>
+            <p class="muted">Entre commits e deploys, meu foco: aprender, evoluir e criar coisas incríveis.</p>
+        </section>
+
+        <!-- Stack tecnológica -->
+        <section id="stack" class="section container fade" aria-labelledby="stack-heading">
+            <h2 id="stack-heading">Tech Stack</h2>
+            <div class="stack-grid">
+                <img src="https://skillicons.dev/icons?i=javascript,html,css,java,php,py,mysql,git,vscode,figma" 
+                     alt="Tecnologias: JavaScript, HTML, CSS, Java, PHP, Python, MySQL, Git, VS Code, Figma" 
+                     width="480" height="48">
+            </div>
+        </section>
+
+        <!-- Projeto em destaque -->
+        <section class="section container fade" aria-labelledby="featured-heading">
+            <h2 id="featured-heading">Projeto em destaque</h2>
+            <article class="card project-card">
+                <div class="project-media">
+                    <img src="https://github.com/user-attachments/assets/fb12e53d-0a2a-48af-9322-3d9db9a25378" 
+                         alt="Visualização do sistema Titan Fit" 
+                         width="600" height="300">
+                </div>
+                <div class="project-body">
+                    <h3>Titan Fit — Sistema de Gestão para Academias</h3>
+                    <p class="muted">PHP • MySQL • Interface responsiva</p>
+                    <ul>
+                        <li>Cadastro e controle de alunos</li>
+                        <li>Relatórios e métricas</li>
+                        <li>Layouts responsivos</li>
+                    </ul>
+                    <div class="project-actions">
+                        <a href="https://github.com/Gabrielli-Rech/Titan-Fit" class="btn-outline" target="_blank" rel="noopener noreferrer">Ver no GitHub</a>
+                        <a href="projects.html#titan-fit" class="btn-ghost">Mais detalhes</a>
+                    </div>
+                </div>
+            </article>
+        </section>
+
+        <!-- Estatísticas do GitHub -->
+        <section class="section container fade" aria-labelledby="github-heading">
+            <h2 id="github-heading">GitHub</h2>
+            <div class="stats-grid">
+                <img src="https://github-readme-stats.vercel.app/api?username=Gabrielli-Rech&show_icons=true&theme=default&hide_border=true&count_private=true" 
+                     alt="Estatísticas do GitHub: 0 stars, 0 forks, 0 contribuições" 
+                     width="495" height="195">
+                <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gabrielli-Rech&layout=compact&theme=default&hide_border=true&langs_count=8" 
+                     alt="Linguagens mais usadas: JavaScript, HTML, CSS, etc." 
+                     width="373" height="195">
+            </div>
+        </section>
+
+        <!-- Contato -->
+        <section id="contact" class="section container fade" aria-labelledby="contact-heading">
+            <h2 id="contact-heading">Contato</h2>
+            <p class="muted">📍 Porto Alegre • RS • Brasil</p>
+            <p>Quer trocar uma ideia? Manda um e-mail: <a href="mailto:gabriellirech78@gmail.com" class="link">gabriellirech78@gmail.com</a></p>
+        </section>
+    </main>
+
+    <!-- Rodapé -->
+    <footer class="footer">
+        <div>Feito com <span aria-label="café">☕</span> e calma — © <span id="year"></span> Gabrielli Rech</div>
+        <div class="footer-links">
+            <button id="openTerminalFooter" class="btn-ghost" aria-haspopup="dialog">Abrir Terminal</button>
+            <a href="projects.html" class="nav-link">Projetos</a>
+        </div>
+    </footer>
+
+    <!-- Modal do terminal -->
+    <div id="terminalModal" class="terminal-modal" aria-hidden="true" aria-labelledby="terminal-title" role="dialog">
+        <div class="terminal">
+            <div class="terminal-header">
+                <div class="dots" aria-hidden="true">
+                    <span class="dot red"></span>
+                    <span class="dot yellow"></span>
+                    <span class="dot green"></span>
+                </div>
+                <div id="terminal-title" class="terminal-title">gabrielli@portfolio: ~</div>
+                <button id="closeTerminal" class="btn-icon" aria-label="Fechar terminal">✕</button>
+            </div>
+
+            <div class="terminal-body" id="terminalBody" role="log" aria-live="polite">
+                <div class="terminal-line">Bem-vinda(o)! Digite <span class="code">help</span> para ver comandos.</div>
+            </div>
+
+            <form id="terminalForm" class="terminal-input">
+                <label for="terminalInput" class="sr-only">Comando do terminal</label>
+                <input id="terminalInput" autocomplete="off" spellcheck="false" placeholder="$" aria-describedby="terminal-help" />
+                <div id="terminal-help" class="sr-only">Digite um comando e pressione Enter para executar</div>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script src="terminal-enhanced.js"></script>
+</body>
+
+</html>
